@@ -1,0 +1,45 @@
+{
+  "name": "sanloc-app",
+  "description": "San#Loc - Professional Digital Tourist ID Platform",
+  "image": "heroku/nodejs",
+  "repository": "https://github.com/your-username/sanloc-app",
+  "keywords": ["node", "express", "mongodb", "travel", "digital-id"],
+  "addons": [
+    {
+      "plan": "mongolab:sandbox",
+      "as": "MONGODB"
+    },
+    {
+      "plan": "heroku-redis:hobby-dev",
+      "as": "REDIS"
+    },
+    {
+      "plan": "papertrail:choklad",
+      "as": "PAPERTRAIL"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production",
+    "JWT_SECRET": {
+      "description": "A secret key for JWT token generation",
+      "generator": "secret"
+    },
+    "EMAIL_USER": {
+      "description": "Gmail address for sending emails"
+    },
+    "EMAIL_PASS": {
+      "description": "Gmail app password"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "hobby"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}

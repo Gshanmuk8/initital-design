@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>San#Loc - Digital Tourist ID</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-600 via-blue-400 to-blue-200">
+
+  <!-- Navigation Header -->
+  <nav class="bg-white/20 backdrop-blur-xl border-b border-white/30 p-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <div class="flex items-center space-x-4">
+        <h1 class="text-2xl font-bold text-white">San#Loc</h1>
+        <span class="text-blue-100">Digital Travel Platform</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span id="userWelcome" class="text-white font-medium"></span>
+        <button id="editProfileBtn" class="px-4 py-2 bg-white/20 text-white rounded-lg hover:bg-white/30 transition-colors">
+          Edit Profile
+        </button>
+        <button id="logoutBtn" class="px-4 py-2 bg-red-500/80 text-white rounded-lg hover:bg-red-600 transition-colors">
+          Logout
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="max-w-4xl mx-auto p-6">
+    
+    <!-- Welcome Section -->
+    <div class="text-center mb-10">
+      <h2 class="text-4xl font-bold text-white mb-4">Your Digital Tourist ID</h2>
+      <p class="text-blue-100 text-lg">Your secure travel companion for the digital age</p>
+    </div>
+
+    <!-- Digital ID Card -->
+    <div id="digitalIdCard" class="max-w-2xl mx-auto mb-8">
+      <!-- Card will be dynamically generated here -->
+    </div>
+
+    <!-- Loading State -->
+    <div id="loadingState" class="text-center">
+      <div class="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-white"></div>
+      <p class="text-white mt-2">Loading your Digital ID...</p>
+    </div>
+
+    <!-- No Profile State -->
+    <div id="noProfileState" class="hidden text-center">
+      <div class="bg-white/20 backdrop-blur-xl rounded-3xl p-10 border border-white/30">
+        <div class="text-6xl mb-4">🎫</div>
+        <h3 class="text-2xl font-bold text-white mb-4">Complete Your Profile</h3>
+        <p class="text-blue-100 mb-6">You haven't created your Digital Tourist ID yet. Complete your profile to get started!</p>
+        <a href="/profile" class="inline-block px-6 py-3 bg-gradient-to-r from-green-500 to-green-700 text-white font-semibold rounded-xl shadow-lg hover:scale-105 transition-transform duration-200">
+          Complete Profile
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

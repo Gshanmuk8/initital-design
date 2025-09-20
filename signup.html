@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>San#Loc - Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-600 via-blue-400 to-blue-200">
+
+  <!-- Glassmorphic Card -->
+  <div class="w-full max-w-md bg-white/20 backdrop-blur-xl rounded-3xl shadow-2xl p-10 border border-white/30">
+    
+    <!-- Logo / Title -->
+    <div class="text-center mb-8">
+      <h1 class="text-5xl font-extrabold text-white tracking-wide drop-shadow-lg">San#Loc</h1>
+      <p class="text-blue-100 mt-3 text-lg">Join us for secure travel experiences.</p>
+    </div>
+
+    <!-- Signup Form -->
+    <form id="signupForm" class="space-y-6">
+      <div>
+        <label for="name" class="block text-sm font-medium text-white/90">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required
+          class="mt-2 w-full px-4 py-3 rounded-xl bg-white/30 text-white placeholder-white/70 border border-white/40 focus:ring-2 focus:ring-blue-300 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="email" class="block text-sm font-medium text-white/90">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required
+          class="mt-2 w-full px-4 py-3 rounded-xl bg-white/30 text-white placeholder-white/70 border border-white/40 focus:ring-2 focus:ring-blue-300 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="password" class="block text-sm font-medium text-white/90">Password</label>
+        <input type="password" id="password" name="password" placeholder="••••••••" required
+          class="mt-2 w-full px-4 py-3 rounded-xl bg-white/30 text-white placeholder-white/70 border border-white/40 focus:ring-2 focus:ring-blue-300 focus:outline-none" />
+        <p class="text-xs text-blue-100 mt-1">Must be at least 6 characters long</p>
+      </div>
+
+      <button type="submit" id="signupBtn"
+        class="w-full py-3 rounded-xl bg-gradient-to-r from-blue-500 to-blue-700 text-white font-semibold shadow-lg hover:scale-105 transition-transform duration-200 disabled:opacity-50 disabled:cursor-not-allowed">
+        Create Account
+      </button>
+    </form>
+
+    <!-- Status Message -->
+    <div id="statusMessage" class="mt-4 p-3 rounded-xl text-center text-sm hidden"></div>
+
+    <!-- Extra Links -->
+    <div class="text-center mt-6 space-y-2">
+      <p class="text-sm text-blue-100">Already have an account?</p>
+      <a href="/login.html" class="text-sm text-white hover:underline font-semibold">Sign In Here</a>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>
